@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Act5_2/Act5_2.vcxproj" Id="0799d675-4332-4c52-be84-c9373cdc8d3e" />
+</Solution>
